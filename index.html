@@ -1,239 +1,581 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-<meta charset="UTF-8">
-<title>QuantumFlix – AI Movie Recommendation System</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="QuantumFlix is a machine learning-based movie recommendation platform using movie metadata and cosine similarity.">
+
+    <title>QuantumFlix | AI Movie Recommendation System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
-<body>
-
-<!-- HERO -->
-<div class="hero">
-
-<h1>QuantumFlix – AI Movie Recommendation System</h1>
-
-<p>Machine Learning Based Movie Recommendation Web Application</p>
-
-<a href="https://github.com/harshitha-urss/quantumflix"
-class="btn"
-style="
-background-color:#0b1fff;
-color:white;
-border:3px solid white;
-font-size:16px;
-">
-Source Code
-</a>
-
-</div>
-
-
-
-<!-- README -->
-<section>
-
-<h2>README</h2>
-
-<p>
-QuantumFlix is an AI-powered movie recommendation platform designed to
-suggest movies based on user preferences using machine learning
-similarity algorithms.
-</p>
-
-<p>
-The system analyzes movie metadata such as genres, ratings and
-descriptions to recommend movies similar to the user's selected movie.
-</p>
-
-<a class="btn"
-href="https://github.com/harshitha-urss/quantumflix/blob/main/README.md"
-target="_blank">
-
-View Project README
-
-</a>
-
-</section>
-
-
-
-<!-- SOURCE CODE -->
-<section>
-
-<h2>Open Repository</h2>
-
-<p>
-The complete source code of the QuantumFlix project including backend,
-frontend and machine learning components is available on GitHub.
-</p>
-
-<a class="btn"
-href="https://github.com/harshitha-urss/quantumflix">
-
-Open Repository
-
-</a>
-
-</section>
-
-
-
-<!-- PROBLEM STATEMENT -->
-<section>
-
-<h2>Problem Statement</h2>
-
-<p>
-Streaming platforms contain thousands of movies, making it difficult
-for users to discover movies matching their interests.
-</p>
-
-<p>
-QuantumFlix solves this problem by recommending movies using machine
-learning similarity algorithms that analyze movie features and user
-selections.
-</p>
-
-</section>
-
-
-
-<!-- LIVE WEBSITE -->
-<section>
-
-<h2>Live Website</h2>
-
-<a class="btn"
-href="https://quantumflix.onrender.com/"
-target="_blank">
-
-Open Live Application
-
-</a>
-
-</section>
-
-
-
-<!-- INTERFACE -->
-<section>
-
-<h2>Interface</h2>
-
-<img src="assets/interface.jpeg" class="image-box">
-
-</section>
-
-
-<!-- LOGIN PAGE -->
-<section>
-
-<h2>Login Page</h2>
-
-<img src="assets/login_page.jpeg" class="image-box">
-
-</section>
-
-
-<!-- REGISTRATION PAGE -->
-<section>
-
-<h2>Registration Page</h2>
-
-<img src="assets/registration_page.jpeg" class="image-box">
-
-</section>
-
-
-
-<!-- SYSTEM ARCHITECTURE -->
-<section>
-
-<h2>System Architecture</h2>
-
-<img src="architecture.png" class="image-box architecture-img">
-
-</section>
-
-
-
-<!-- WORKING PROCESS -->
-<section>
-
-<h2>Working Process</h2>
-
-<ul>
-
-<li>User logs into the QuantumFlix platform</li>
-
-<li>User selects a movie</li>
-
-<li>Movie features are processed</li>
-
-<li>Cosine similarity algorithm compares movies</li>
-
-<li>Top similar movies are retrieved</li>
-
-<li>Recommended movies are displayed</li>
-
-</ul>
-
-</section>
-
-
-
-<!-- TECHNOLOGIES -->
-<section>
-
-<h2>Technologies Used</h2>
-
-<div class="tech">
-
-Node.js | Express | MongoDB | Machine Learning |
-HTML | CSS | JavaScript
-
-</div>
-
-</section>
-
-
-
-<!-- RESULTS -->
-<section>
-
-<h2>Results</h2>
-
-<p>
-The QuantumFlix system successfully generates personalized movie
-recommendations based on similarity between movies and user selections.
-</p>
-
-<p>
-The platform provides an interactive web interface where users can
-browse movies, log into the system, and receive relevant movie
-suggestions instantly.
-</p>
-
-<p>
-This demonstrates how machine learning similarity algorithms can be
-integrated with modern web technologies to build scalable
-recommendation systems for streaming platforms.
-</p>
-
-</section>
-
-
-
-<!-- FOOTER -->
-<footer>
-
-<p>Developed by Harshitha M V 2026 | AI & ML Project</p>
-
-</footer>
-
-<script src="script.js"></script>
+<body id="top">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <a href="#top" class="brand">
+                Quantum<span>Flix</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#recommendation">Recommendation</a>
+                <a href="#workflow">Workflow</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#interface">Interface</a>
+                <a href="#technology">Technology</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-content">
+
+            <div class="project-disclaimer">
+                ACADEMIC AI & MACHINE LEARNING PROJECT
+                <span>
+                    A movie recommendation application demonstrating
+                    similarity-based recommendation techniques and
+                    full-stack web development.
+                </span>
+            </div>
+
+            <p class="project-label">
+                ARTIFICIAL INTELLIGENCE / MACHINE LEARNING / RECOMMENDER SYSTEMS
+            </p>
+
+            <h1>
+                QuantumFlix
+                <span>AI-Powered Movie Recommendation System</span>
+            </h1>
+
+            <p class="hero-description">
+                A machine learning-based web application that analyses
+                movie metadata and applies similarity algorithms to
+                recommend movies related to a user's selected title.
+            </p>
+
+            <div class="hero-actions">
+
+                <a class="btn"
+                   href="https://github.com/harshitha-urss/quantumflix"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Source Code
+                </a>
+
+                <a class="btn btn-secondary"
+                   href="https://quantumflix.onrender.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Explore Live Application
+                </a>
+
+            </div>
+
+            <div class="hero-meta">
+                <span>Python-free JavaScript Backend</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MongoDB</span>
+                <span>Cosine Similarity</span>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- OVERVIEW -->
+        <section id="overview">
+            <div class="container">
+
+                <p class="section-label">01 / PROJECT OVERVIEW</p>
+
+                <h2>Making Movie Discovery More Intelligent</h2>
+
+                <p class="section-description">
+                    Streaming platforms offer extensive movie catalogues,
+                    making it difficult for users to discover content
+                    that matches their interests. QuantumFlix explores
+                    a machine learning-based approach to movie discovery
+                    by comparing movie metadata and retrieving similar
+                    titles based on a selected movie.
+                </p>
+
+                <div class="overview-grid">
+
+                    <article class="overview-card">
+                        <h3>Movie Metadata</h3>
+                        <p>
+                            Uses movie information such as genres,
+                            ratings and descriptions as the basis
+                            for similarity-based recommendations.
+                        </p>
+                    </article>
+
+                    <article class="overview-card">
+                        <h3>Similarity Analysis</h3>
+                        <p>
+                            Applies cosine similarity to compare
+                            movie representations and identify
+                            related titles.
+                        </p>
+                    </article>
+
+                    <article class="overview-card">
+                        <h3>Movie Recommendations</h3>
+                        <p>
+                            Retrieves top similar movies and
+                            presents the recommendations through
+                            an interactive web application.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROBLEM STATEMENT -->
+        <section class="section-alt" id="problem">
+            <div class="container">
+
+                <p class="section-label">02 / PROBLEM STATEMENT</p>
+
+                <h2>Addressing the Challenge of Content Discovery</h2>
+
+                <p class="section-description">
+                    Large streaming catalogues can make it challenging
+                    for users to find movies that align with their
+                    interests. Browsing through numerous titles
+                    manually can make the discovery process less
+                    efficient.
+                </p>
+
+                <p class="section-description">
+                    QuantumFlix addresses this problem by analysing
+                    movie features and comparing titles through
+                    similarity-based recommendations. Users can
+                    select a movie and explore other titles that
+                    share similar characteristics.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- RECOMMENDATION APPROACH -->
+        <section id="recommendation">
+            <div class="container">
+
+                <p class="section-label">03 / RECOMMENDATION APPROACH</p>
+
+                <h2>Similarity-Based Movie Recommendations</h2>
+
+                <p class="section-description">
+                    The recommendation process compares movie
+                    representations using cosine similarity.
+                    This approach helps identify movies with
+                    similar feature patterns relative to
+                    the selected title.
+                </p>
+
+                <div class="recommendation-card">
+
+                    <div class="recommendation-copy">
+                        <h3>Cosine Similarity</h3>
+
+                        <p>
+                            Cosine similarity measures the similarity
+                            between two feature vectors by comparing
+                            the angle between them. In QuantumFlix,
+                            it is used to compare movie representations
+                            and retrieve similar movies.
+                        </p>
+                    </div>
+
+                    <div class="similarity-formula">
+                        <span class="formula-label">COSINE SIMILARITY</span>
+                        <p>
+                            Similarity(A, B) =
+                            (A · B) / (||A|| × ||B||)
+                        </p>
+                        <span class="formula-note">
+                            A and B represent movie feature vectors.
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- WORKING PROCESS -->
+        <section class="section-alt" id="workflow">
+            <div class="container">
+
+                <p class="section-label">04 / SYSTEM WORKFLOW</p>
+
+                <h2>How QuantumFlix Works</h2>
+
+                <p class="section-description">
+                    The application follows a recommendation workflow
+                    that connects user interaction, movie feature
+                    processing, similarity comparison and
+                    recommendation retrieval.
+                </p>
+
+                <div class="process-grid">
+
+                    <article class="process-step">
+                        <span class="step-number">01</span>
+                        <h3>User Authentication</h3>
+                        <p>
+                            Users access the QuantumFlix platform
+                            through its login and registration
+                            interface.
+                        </p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">02</span>
+                        <h3>Movie Selection</h3>
+                        <p>
+                            The user selects a movie for which
+                            they want to discover similar titles.
+                        </p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">03</span>
+                        <h3>Feature Processing</h3>
+                        <p>
+                            Movie metadata and relevant features
+                            are processed for recommendation.
+                        </p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">04</span>
+                        <h3>Similarity Computation</h3>
+                        <p>
+                            Cosine similarity compares movie
+                            representations to identify related
+                            titles.
+                        </p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">05</span>
+                        <h3>Recommendation Retrieval</h3>
+                        <p>
+                            The recommendation engine retrieves
+                            the top similar movies.
+                        </p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">06</span>
+                        <h3>Results Display</h3>
+                        <p>
+                            Recommended movies are presented
+                            to the user through the web interface.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SYSTEM ARCHITECTURE -->
+        <section id="architecture">
+            <div class="container">
+
+                <p class="section-label">05 / SYSTEM ARCHITECTURE</p>
+
+                <h2>Application Architecture</h2>
+
+                <p class="section-description">
+                    A high-level view of the application workflow,
+                    from movie selection and metadata processing
+                    to similarity computation and recommendation
+                    display.
+                </p>
+
+                <div class="architecture-container">
+                    <img
+                        src="architecture.png"
+                        alt="QuantumFlix system architecture diagram"
+                        loading="lazy">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- APPLICATION INTERFACE -->
+        <section class="section-alt" id="interface">
+            <div class="container">
+
+                <p class="section-label">06 / APPLICATION INTERFACE</p>
+
+                <h2>Explore the QuantumFlix Experience</h2>
+
+                <p class="section-description">
+                    Screenshots from the application demonstrate
+                    its main interface and user authentication
+                    screens.
+                </p>
+
+                <div class="interface-grid">
+
+                    <article class="interface-card">
+                        <div class="interface-image">
+                            <img
+                                src="assets/interface.jpeg"
+                                alt="QuantumFlix main application interface"
+                                loading="lazy">
+                        </div>
+
+                        <div class="interface-caption">
+                            <h3>Main Interface</h3>
+                            <p>
+                                The QuantumFlix application
+                                interface for movie discovery.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="interface-card">
+                        <div class="interface-image">
+                            <img
+                                src="assets/login_page.jpeg"
+                                alt="QuantumFlix user login page"
+                                loading="lazy">
+                        </div>
+
+                        <div class="interface-caption">
+                            <h3>Login Page</h3>
+                            <p>
+                                User login interface for
+                                accessing the platform.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="interface-card">
+                        <div class="interface-image">
+                            <img
+                                src="assets/registration_page.jpeg"
+                                alt="QuantumFlix user registration page"
+                                loading="lazy">
+                        </div>
+
+                        <div class="interface-caption">
+                            <h3>Registration Page</h3>
+                            <p>
+                                User registration interface
+                                for creating an account.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TECHNOLOGY STACK -->
+        <section id="technology">
+            <div class="container">
+
+                <p class="section-label">07 / TECHNOLOGY STACK</p>
+
+                <h2>Tools and Technologies</h2>
+
+                <p class="section-description">
+                    Technologies used to build the web application,
+                    manage backend functionality, support data
+                    storage and implement the recommendation
+                    experience.
+                </p>
+
+                <div class="technology-groups">
+
+                    <div class="technology-group">
+                        <h3>Backend</h3>
+                        <div class="tech">
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                        </div>
+                    </div>
+
+                    <div class="technology-group">
+                        <h3>Database</h3>
+                        <div class="tech">
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+
+                    <div class="technology-group">
+                        <h3>Machine Learning</h3>
+                        <div class="tech">
+                            <span>Machine Learning</span>
+                            <span>Cosine Similarity</span>
+                            <span>Movie Metadata</span>
+                        </div>
+                    </div>
+
+                    <div class="technology-group">
+                        <h3>Frontend</h3>
+                        <div class="tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RESULTS -->
+        <section class="section-alt" id="results">
+            <div class="container">
+
+                <p class="section-label">08 / PROJECT OUTCOMES</p>
+
+                <h2>Results and Observations</h2>
+
+                <p class="section-description">
+                    QuantumFlix demonstrates how similarity-based
+                    machine learning techniques can be integrated
+                    into a web application to support movie
+                    discovery.
+                </p>
+
+                <div class="results-grid">
+
+                    <article class="results-card">
+                        <h3>Recommendation Functionality</h3>
+                        <p>
+                            Generates movie recommendations
+                            based on similarity between
+                            selected and related titles.
+                        </p>
+                    </article>
+
+                    <article class="results-card">
+                        <h3>Interactive Application</h3>
+                        <p>
+                            Provides a web interface with
+                            movie discovery and user
+                            authentication screens.
+                        </p>
+                    </article>
+
+                    <article class="results-card">
+                        <h3>Full-Stack Integration</h3>
+                        <p>
+                            Demonstrates the integration
+                            of recommendation logic with
+                            backend, database and frontend
+                            technologies.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- LIVE APPLICATION -->
+        <section id="live-application">
+            <div class="container">
+
+                <p class="section-label">09 / INTERACTIVE APPLICATION</p>
+
+                <h2>Explore the Live QuantumFlix Application</h2>
+
+                <p class="section-description">
+                    Visit the deployed application to explore
+                    its interface and available movie
+                    recommendation functionality.
+                </p>
+
+                <a class="btn"
+                   href="https://quantumflix.onrender.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Open Live Application
+                </a>
+
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="explore-section">
+            <div class="container">
+
+                <p class="section-label">EXPLORE THE IMPLEMENTATION</p>
+
+                <h2>Interested in the Technical Details?</h2>
+
+                <p>
+                    Explore the source code, backend implementation
+                    and project resources on GitHub.
+                </p>
+
+                <a class="btn"
+                   href="https://github.com/harshitha-urss/quantumflix"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Explore Source Code
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                Quantum<span>Flix</span>
+            </div>
+
+            <p class="footer-author">HARSHITHA M V</p>
+
+            <p class="footer-project">
+                AI & Machine Learning Project
+            </p>
+
+            <p class="footer-role">
+                AI Engineer | Generative AI | Machine Learning | Deep Learning
+            </p>
+
+            <a href="#top" class="back-to-top">
+                Back to top ↑
+            </a>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
